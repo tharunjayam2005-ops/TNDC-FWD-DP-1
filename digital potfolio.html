@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tharunkumar | Portfolio</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+<style>
+:root { --nav-h: 64px; }
+* { box-sizing: border-box; }
+
+/* Background image for full page */
+html {
+  height: 100%;
+  background: url('https://images.pexels.com/photos/1089438/pexels-photo-1089438.jpeg') no-repeat center center fixed;
+  background-size: cover;
+}
+body {
+  height: 100%;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  position: relative;
+  z-index: 0;
+}
+
+/* Overlay to improve contrast */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: -1;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed; top: 0; left: 0; right: 0; height: var(--nav-h);
+  display: flex; align-items: center; justify-content: center; gap: 28px;
+  background: #222; color: #fff; z-index: 1000; padding: 0 16px;
+}
+.navbar a {
+  color: #fff; text-decoration: none; font-size: 16px; padding: 10px 6px;
+}
+.navbar a[aria-current="page"] { border-bottom: 2px solid #00bfff; }
+
+/* Transparent sections */
+.section {
+  position: fixed; inset: var(--nav-h) 0 0 0;
+  display: none;
+  padding: 24px; overflow: auto;
+  font-size: 24px; text-align: center;
+  background: transparent !important;
+  color: white;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  height: 100%;
+  padding: 60px 20px;
+  text-align: center;
+}
+.hero img {
+  max-width: 300px;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+.hero h1 { font-size: 2.5rem; }
+
+/* Buttons */
+button {
+  padding: 10px 20px;
+  background-color: rgba(255,255,255,0.1);
+  border: 2px solid currentColor;
+  color: inherit;
+  cursor: pointer;
+  margin-top: 10px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+button:hover {
+  background-color: currentColor;
+  color: black;
+}
+
+/* Social media icon colors and effects */
+.social-links a {
+  margin: 0 15px;
+  font-size: 32px;
+  transition: 0.3s;
+}
+.social-links a .fa-instagram { color: #E4405F; }
+.social-links a .fa-facebook { color: #1877F2; }
+.social-links a .fa-youtube { color: #FF0000; }
+.social-links a .fa-x { color: #000000; }
+.social-links a:hover i {
+  filter: brightness(1.2);
+  transform: scale(1.2);
+}
+
+/* Services */
+.services {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  font-family: 'Open Sans', sans-serif;
+}
+.service-card {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+/* Contact form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+}
+.contact-form input, .contact-form textarea {
+  margin: 10px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+.contact-form button {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #28a745;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.contact-form button:hover {
+  background-color: #218838;
+}
+</style>
+</head>
+<body>
+<!-- Top Nav -->
+<header class="header">
+<nav class="navbar">
+<a href="#home" class="logo">Portfolio.</a>
+<a href="#home" id="link-home">Home</a>
+<a href="#about" id="link-about">About</a>
+<a href="#services" id="link-services">Services</a>
+<a href="#projects" id="link-projects">Projects</a>
+<a href="#contact" id="link-contact">Contact</a>
+</nav>
+</header>
+
+<!-- Home Section -->
+<section id="home" class="section hero">
+<div>
+<h1><i class="fas fa-shield-alt"></i> Hello, I am <br /> <strong>THARUNKUMAR D</strong></h1>
+<p>A Cybersecurity Analyst is a professional who protects an organization's computer networks and systems from cyberattacks. They monitor network traffic, investigate security breaches, and install security measures like firewalls and encryption to prevent unauthorized access. </p>
+<button onclick="downloadCV()">Download CV</button>
+</div>
+<img src="https://images.pexels.com/photos/5380635/pexels-photo-5380635.jpeg" alt="Profile" />
+</section>
+
+<!-- About Section -->
+<section id="about" class="section">
+<h2>About Me</h2>
+<p>I am a Cyber Security Analyst with a strong interest in protecting digital systems and ensuring the confidentiality, integrity, and availability of information. In today’s technology-driven world, cyber threats are constantly evolving, and I have dedicated my career to staying ahead of these challenges. My work focuses on identifying vulnerabilities, analyzing risks, and implementing robust security solutions that safeguard networks, applications, and sensitive data.</p>
+<p>Over time, I have developed skills in areas such as network security, penetration testing, vulnerability assessment, data protection, and incident response. I enjoy investigating security alerts, monitoring systems for unusual activity, and using advanced tools to strengthen defenses against potential attacks. Beyond technical skills, I believe effective cybersecurity also requires clear policies, teamwork, and awareness training to ensure that people, processes, and technologies work together securely.</p>
+<p>As a professional, I am committed to continuous learning because cybersecurity is a rapidly changing field. I regularly update my knowledge about the latest threats, tools, and defensive strategies to provide the best protection possible. My goal is not only to prevent cyber incidents but also to create a culture of security that builds trust and resilience within organizations.</p>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="section">
+<h2>Services</h2>
+<div class="services">
+<div class="service-card">
+<h3><i class="fas fa-lock"></i> Network Security</h3>
+<p>I provide comprehensive network security solutions that protect organizations from cyber threats, unauthorized access, and data breaches. This includes setting up and managing firewalls, intrusion detection/prevention systems (IDS/IPS), and secure network configurations. My focus is on ensuring that networks remain resilient, monitored, and protected against modern attack vectors such as malware, phishing, and DDoS attacks.</p>
+</div>
+<div class="service-card">
+<h3><i class="fas fa-bug"></i> Penetration Testing</h3>
+<p>I conduct ethical hacking and penetration testing to identify vulnerabilities before malicious attackers can exploit them. Using advanced tools and techniques, I simulate real-world cyberattacks to assess the strength of systems, applications, and networks. After testing, I provide a detailed vulnerability report along with recommended fixes, helping organizations improve their security posture and meet compliance standards.</p>
+</div>
+<div class="service-card">
+<h3><i class="fas fa-database"></i> Data Protection</h3>
+<p>Data is the most valuable asset of any organization, and I specialize in securing sensitive information through encryption, access control, and compliance with data privacy regulations (GDPR, HIPAA, etc.). My services ensure confidentiality, integrity, and availability of critical data, whether stored on-premises, in transit, or in the cloud. I also design backup and recovery strategies to minimize downtime in case of data loss.</p>
+</div>
+</div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="section">
+<h2>Projects</h2>
+<div class="services">
+<div class="service-card">
+<h3><i class="fas fa-search"></i>
+<a href="https://owasp.org/" target="_blank">Vulnerability Assessment</a>
+</h3>
+<p>Vulnerability Assessment is a critical process in cybersecurity that focuses on identifying, analyzing, and prioritizing weaknesses within an organization’s systems, networks, and applications. The primary goal of this process is to ensure that potential security flaws are discovered before they can be exploited by malicious attackers. By proactively detecting vulnerabilities, organizations can strengthen their defense strategies, reduce risks, and maintain the integrity of their digital assets.</p>
+</div>
+<div class="service-card">
+<h3><i class="fas fa-user-secret"></i>
+<a href="https://www.kali.org/" target="_blank">Penetration Testing Lab</a>
+</h3>
+<p>A Penetration Testing Lab is a controlled environment designed to simulate real-world cyberattacks on systems, networks, or applications to identify vulnerabilities before they can be exploited by malicious attackers. It provides cybersecurity professionals and students with a safe space to practice offensive and defensive security techniques without causing harm to actual systems.</p>
+</div>
+<div class="service-card">
+<h3><i class="fas fa-database"></i>
+<a href="https://www.mongodb.com/security" target="_blank">Secure Database Implementation</a>
+</h3>
+<p>In the digital era, databases are the backbone of every organization, storing sensitive information such as financial records, customer details, and business intelligence. With cyber threats becoming increasingly sophisticated, protecting databases is one of the most critical aspects of cybersecurity. Secure Database Implementation refers to the process of designing, configuring, and managing databases with strong security measures to ensure confidentiality, integrity, and availability of data.</p>
+</div>
+<div class="service-card">
+<h3><i class="fas fa-shield-alt"></i>
+<a href="https://owasp.org/www-project-top-ten/" target="_blank">Web Application Security</a>
+</h3>
+<p>Web Application Security is the practice of protecting websites and online applications from cyber threats, data breaches, and unauthorized access. Since most businesses rely on web-based platforms for communication, transactions, and services, securing these applications has become a top priority. Weak security in a web application can expose sensitive information such as customer data, financial records, or business secrets, making it a prime target for attackers.</p>
+</div>
+<div class="service-card">
+<h3><i class="fas fa-cloud"></i>
+<a href="https://cloud.google.com/security" target="_blank">Cloud Security Monitoring</a>
+</h3>
+<p>Cloud Security Monitoring is a critical process that ensures the safety, availability, and integrity of data, applications, and services hosted on cloud platforms. With the widespread adoption of cloud computing by businesses and individuals, the risks of cyber threats, unauthorized access, and data breaches have also increased. Cloud Security Monitoring helps organizations continuously observe and analyze activities in their cloud environment, detect unusual patterns, and respond to potential threats in real-time.</p>
+</div>
+</div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="section">
+<h2>Contact Me</h2>
+<form class="contact-form" id="contactForm">
+<input type="text" placeholder="Full Name" required />
+<input type="email" placeholder="Email Address" required />
+<input type="text" placeholder="Subject" required />
+<textarea placeholder="Your Message" required></textarea>
+<button type="submit">Send Message</button>
+</form>
+
+<h2>Follow Me</h2>
+<div class="social-links">
+<a href="https://www.instagram.com/mr.tharun5555" target="_blank"><i class="fab fa-instagram"></i></a>
+<a href="https://www.facebook.com/share/1JiSL51jfN/" target="_blank"><i class="fab fa-facebook"></i></a>
+<a href="https://youtube.com/@tharun586" target="_blank"><i class="fab fa-youtube"></i></a>
+<a href="https://x.com/tharunkumar0205" target="_blank"><i class="fab fa-x"></i></a>
+</div>
+</section>
+
+<script>
+// Navigation to switch sections
+function showFromHash() {
+  const id = (location.hash || "#home").slice(1);
+  document.querySelectorAll(".section").forEach(sec => sec.style.display = "none");
+  const target = document.getElementById(id) || document.getElementById("home");
+  target.style.display = "block";
+  document.querySelectorAll(".navbar a").forEach(a => a.removeAttribute("aria-current"));
+  const activeLink = document.getElementById("link-" + target.id);
+  if (activeLink) activeLink.setAttribute("aria-current", "page");
+}
+window.addEventListener("hashchange", showFromHash);
+window.addEventListener("DOMContentLoaded", showFromHash);
+
+// Download CV demo (replace with actual file)
+function downloadCV() {
+  window.open("your-cv.pdf", "_blank");
+}
+
+// Contact form demo
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+  alert("Message sent! (This is a demo form.)");
+});
+</script>
+</body>
+</html>
